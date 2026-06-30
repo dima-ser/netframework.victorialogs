@@ -77,7 +77,7 @@ public class Global : HttpApplication
 ```
 
 
-The application will now log all uncaught exceptions to VictoriaLogs. To log manually log from an .aspx page:
+The application will now log all uncaught exceptions to VictoriaLogs. To log manually from an .aspx page:
 
 ```
 <%@ Import Namespace="YourAppNamespace" %>
