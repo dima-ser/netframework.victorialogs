@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net461</TargetFramework>
     <PackageId>Dimaser.NetFramework.VictoriaLogs</PackageId>
-    <Version>0.7.0</Version>
+    <Version>0.7.1</Version>
     <Authors>dima-ser</Authors>
     <Description>ILogger provider for VictoriaLogs (NET Framework)</Description>
     <RootNamespace>Dimaser.NetFramework.VictoriaLogs</RootNamespace>
