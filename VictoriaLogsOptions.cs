@@ -1,4 +1,4 @@
-namespace Dimaser.NetFramework.VictoriaLogs
+namespace Dimaser.VictoriaLogs.NetFramework
 {
     using Microsoft.Extensions.Logging;
     public class VictoriaLogsOptions

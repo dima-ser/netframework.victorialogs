@@ -1,5 +1,5 @@
 # VictoriaLogs .NET Framework Logging Provider
-This is for legacy .NET Framework applications. Allows logging from your .NET Framework web app directly to [VictoriaLogs](https://docs.victoriametrics.com/victorialogs/)
+ Allows logging from your .NET Framework web app directly to [VictoriaLogs](https://docs.victoriametrics.com/victorialogs/). Note: the modern .NET 8.0+ version is here: https://github.com/dima-ser/victorialogs.dotnet
 ## Requirements
 .NET Framework 4.6.1+
 ## How to use
@@ -8,11 +8,11 @@ This is for legacy .NET Framework applications. Allows logging from your .NET Fr
 
 If adding from nuget.org: 
 ```
-dotnet add package Dimaser.NetFramework.VictoriaLogs
+dotnet add package Dimaser.VictoriaLogs.NetFramework
 ```
 If building from source, clone the repo and build the project. Create a [local nuget package source](https://learn.microsoft.com/en-us/nuget/consume-packages/install-use-packages-visual-studio#package-sources), then publish the .nupkg to your local package store. Then add it to your project:
 ```
-dotnet add package Dimaser.NetFramework.VictoriaLogs --source [\your-local\package-source]
+dotnet add package Dimaser.VictoriaLogs.NetFramework --source [\your-local\package-source]
 ```
 
 ### Configure
@@ -40,7 +40,7 @@ In your `web.config`, add the following entries under `appSettings`:
 In your `Global.asax`
 ```c#
 using System.Configuration;
-using Dimaser.NetFramework.VictoriaLogs;
+using Dimaser.VictoriaLogs.NetFramework;
 using Microsoft.Extensions.Logging;
 
 public class Global : HttpApplication

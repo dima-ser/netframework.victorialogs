@@ -1,7 +1,7 @@
 using Microsoft.Extensions.Logging;
 using System.Net.Http;
 
-namespace Dimaser.NetFramework.VictoriaLogs
+namespace Dimaser.VictoriaLogs.NetFramework
 {
     public class VictoriaLoggerProvider : ILoggerProvider
     {

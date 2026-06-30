@@ -6,7 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Web;
 
-namespace Dimaser.NetFramework.VictoriaLogs
+namespace Dimaser.VictoriaLogs.NetFramework
 {
     public class VictoriaLogger : ILogger
     {
