@@ -1,5 +1,5 @@
 # VictoriaLogs .NET Framework Logging Provider
- Allows logging from your .NET Framework web app directly to [VictoriaLogs](https://docs.victoriametrics.com/victorialogs/). Note: the modern .NET 8.0+ version is here: https://github.com/dima-ser/victorialogs.dotnet
+ Allows logging from your .NET Framework web app directly to [VictoriaLogs](https://docs.victoriametrics.com/victorialogs/). Note: the modern .NET 8.0+ version is here: https://github.com/dima-ser/Serilog.Sinks.VictoriaLogs
 ## Requirements
 .NET Framework 4.6.1+
 ## How to use
